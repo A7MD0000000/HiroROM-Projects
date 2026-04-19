@@ -1,7 +1,7 @@
 # HiroROM-Projects
 HiroROM Projects
-[4:51 pm, 13/04/2026] Mohamed .hiro: # 🌌 HiroROM 7.1 Beta
-*One UI 7 Port for Samsung Galaxy A17 / A16 / A15*
+🌌 HiroROM 7.1 Beta
+*One UI 7 Port for Samsung Galaxy A15*
 
 Experience the flagship One UI 7 features on your mid-range device with optimized performance and stability.
 
